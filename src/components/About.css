@@ -1,0 +1,87 @@
+/* About Me Section */
+.about {
+  background: linear-gradient(135deg, #8e44ad, #ff6600); /* purple to orange */
+  padding: 100px 50px;
+  border-radius: 20px;
+  color: #fff;
+}
+
+/* Wrapper for photo and text */
+.about-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* Photo Section */
+
+
+/* Text Section */
+.about-text {
+  flex: 2;
+  min-width: 300px;
+}
+
+.about-text h2 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  color: #fff;
+  position: relative;
+}
+
+.about-text h2::after {
+  content: '';
+  width: 60px;
+  height: 4px;
+  background: #ffffff;
+  display: block;
+  margin-top: 10px;
+  border-radius: 2px;
+}
+
+.about-text p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.about-text p span {
+  font-weight: bold;
+  color: #a7ffca; /* highlight your name */
+}
+
+/* Resume Button */
+.resume-btn {
+  background: #fff;
+  color: #48ff00;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.resume-btn:hover {
+  background: #ffeaa7;
+  color: #00ffd9;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about-wrapper {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-photo {
+    margin-bottom: 20px;
+  }
+}
